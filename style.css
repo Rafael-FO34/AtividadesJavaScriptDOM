@@ -1,0 +1,159 @@
+
+/* CONFIGURACOES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f5f8;
+    color: #263746;
+    line-height: 1.6;
+}
+
+/* CABECALHO */
+
+header {
+    background-color: #075b78;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* CONTEUDO */
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.atividade {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.atividade h2 {
+    color: #075b78;
+    margin-bottom: 20px;
+}
+
+/* BOTOES */
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #075b78;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* ATIVIDADE 2 */
+
+.vermelho {
+    background-color: red;
+    color: white;
+    border: 2px solid red;
+}
+
+.verde {
+    background-color: green;
+    color: white;
+    border: 2px solid green;
+}
+
+/* CAMPOS DE TEXTO */
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    margin: 5px;
+    max-width: 100%;
+}
+
+/* ATIVIDADE 5 */
+
+#numero {
+    font-size: 40px;
+    color: #075b78;
+    margin: 15px;
+}
+
+/* ATIVIDADE 6 */
+
+#caixa {
+    width: 150px;
+    height: 150px;
+    background-color: gray;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* ATIVIDADE 7 */
+
+#indicador {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 3px solid #ddd;
+}
+
+/* RODAPE */
+
+footer {
+    background-color: #075b78;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+    }
+
+    .atividade {
+        padding: 18px 12px;
+    }
+
+    .atividade h2 {
+        font-size: 20px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    input {
+        width: 90%;
+    }
+
+}
